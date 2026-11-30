@@ -8,7 +8,7 @@
 # Usage:
 #   docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/work" -e CODCEL_TOKEN \
 #     ghcr.io/codcel-io/codcel generate model.xlsx --targets python
-FROM debian:bookworm-slim AS download
+FROM debian:trixie-slim AS download
 ARG VERSION
 ARG TARGETARCH
 RUN apt-get update \
@@ -30,7 +30,7 @@ RUN set -eu; \
     tar -xzf "${archive}"; \
     install -m 0755 codcel /usr/local/bin/codcel
 
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 ARG VERSION
 LABEL org.opencontainers.image.title="codcel" \
       org.opencontainers.image.description="Transpile Excel workbooks into production-ready source code" \
