@@ -2,7 +2,7 @@
 
 All notable changes to the codcel CLI are documented here.
 
-## Unreleased
+## 0.2.0 — December 2026
 
 First public release of the CLI.
 
