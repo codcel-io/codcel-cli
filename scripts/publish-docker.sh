@@ -10,7 +10,7 @@
 #   echo "$GHCR_PAT" | docker login ghcr.io -u <github-user> --password-stdin
 #     (a token with the write:packages scope)
 #   After the first push, set the package's visibility to Public in the
-#   codcel-io organization's package settings.
+#   package settings (github.com/codcel-io?tab=packages).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
